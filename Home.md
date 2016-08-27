@@ -1,0 +1,6 @@
+# Todo
+
+* Add a build system
+* Add some error checking
+* Functions to iterate mo files
+* Deal with collections of mo files (for several languages at once)
